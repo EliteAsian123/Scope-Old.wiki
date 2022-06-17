@@ -1,0 +1,1 @@
+Welcome to the Scope wiki! Here you can find the documentation for Scope. Have fun!
